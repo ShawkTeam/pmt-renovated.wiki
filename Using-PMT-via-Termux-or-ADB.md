@@ -1,5 +1,3 @@
-# Installing And Using PMT via Termux or ADB
-
 This guide shows you how to use PMT with Termux and ADB. After that, you might want to read [Usage](Usage)!
 
 ## Using PMT via Termux

@@ -1,5 +1,3 @@
-# Release Types
-
 This project provides four different release packages, each tailored for specific Android device architectures and usage preferences.
 
 ---

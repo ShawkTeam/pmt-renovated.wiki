@@ -238,14 +238,3 @@ For example, if you specify 3 partitions, you must also provide 3 output file na
 
 This rule applies to **all commands except `reboot`**, since `reboot` only takes one optional argument.
 
----
-
-## License
-Partition Manager Tool is licensed under the **Apache 2.0 License**.  
-Copyright © YZBruh.
-
----
-
-## Bug Reports
-Please submit issues at:  
-[https://github.com/ShawkTeam/pmt-renovated/issues](https://github.com/ShawkTeam/pmt-renovated/issues)

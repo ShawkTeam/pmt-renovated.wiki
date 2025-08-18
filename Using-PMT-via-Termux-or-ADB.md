@@ -72,7 +72,7 @@ Perfect for quick tasks via ADB.
 ### Step-by-Step Usage
 
 #### Get the Correct Binary
-Download the **`pmt-static`** file that matches your device’s architecture:
+Download the **`pmt-static`** file that matches your device’s architecture (from [releases](https://github.com/ShawkTeam/pmt-renovated/releases)):
 - **`pmt-static-arm64-v8a`** → For 64-bit devices
 - **`pmt-static-armeabi-v7a`** → For 32-bit devices
 

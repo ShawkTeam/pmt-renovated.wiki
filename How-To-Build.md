@@ -25,7 +25,7 @@ unzip android-ndk-*-linux.zip
 ```bash
 sudo pacman -S git cmake ninja
 ```
- - For `dnf` package manager (Fedora):
+ - For `dnf` package manager (Fedora and Fedora based distros):
 ```bash
 sudo dnf install git cmake ninja-build
 ```

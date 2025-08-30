@@ -63,7 +63,7 @@ bash build.sh build
 
 ---
 
-#### Extra Notes.
+#### Extra Notes
  - To clean up the compiled files, use the following command:
 ```bash
 bash build.sh clean

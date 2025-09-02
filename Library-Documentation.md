@@ -408,7 +408,7 @@ Main namespace of the library. Contains all core types, builder classes, and uti
 
 ### Types
 
-#### `PartitionMap::Info`
+#### `Info`
 
 Represents a single partition entry.
 
@@ -429,7 +429,7 @@ struct _entry {
 
 ---
 
-#### `PartitionMap::BasicInfo`
+#### `BasicInfo`
 
 Minimal information about a partition.
 

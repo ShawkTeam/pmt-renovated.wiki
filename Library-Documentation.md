@@ -780,7 +780,7 @@ int main() {
     // -------------------------------
     // Builder usage
     // -------------------------------
-    PartitionMap::BuildMap builder; // Read default dirs
+    PartitionMap::BuildMap builder; // Reads default dirs
 
     // Build map from default directories
     if (!builder.readDefaultDirectories()) {

@@ -193,8 +193,8 @@ pmt reboot [rebootTarget] [OPTIONS]
 ```
 
 **Example usages:**\
-`pmt reboot`
-`pmt reboot recovery`
+`pmt reboot`\
+`pmt reboot recovery`\
 `pmt reboot download`
 
 ---

@@ -4,3 +4,5 @@
 
 You can also add and edit this wiki.
 
+**WARNING: THIS WIKI IS NOT BASED ON THE MAJOR 1.5.0 UPDATE. IT WILL BE UPDATED SOON!**
+

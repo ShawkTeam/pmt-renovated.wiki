@@ -43,8 +43,8 @@ sudo zypper install git cmake ninja
 ### Downloading PMT from GitHub
  - PMT is managed from a single branch. In general, it is always in the development phase. There may be bugs, etc. So my suggestion is to clone the repository via published tags.
 ```bash
-# Example: clone 1.1.0 version release tag. You can also look at tags from the repository on GitHub.
-git clone -b 20250821 https://github.com/ShawkTeam/pmt-renovated 
+# Example: clone 1.6.0 version release tag. You can also look at tags from the repository on GitHub.
+git clone -b 20260403 https://github.com/ShawkTeam/pmt-renovated 
 ```
  - Or you can clone the repository directly (don't specify a branch only with `-b`) and switch between tags with `git switch`.
  - Or just to work on or try out the unreleased version that may be in development...
@@ -58,7 +58,7 @@ export ANDROID_NDK="/home/yzbruh/Desktop/Development/android-ndk-r28c"
 ```
  - Now all you have to do is run build.sh!
 ```bash
-bash build.sh build
+bash build/scripts/build.sh build
 ```
 
 ---
@@ -66,13 +66,13 @@ bash build.sh build
 #### Extra Notes
  - To clean up the compiled files, use the following command:
 ```bash
-bash build.sh clean
+bash build/scripts/build.sh clean
 ```
  - To recompile (clean + build), use the following command:
 ```bash
-bash build.sh rebuild
+bash build/scripts/build.sh rebuild
 ```
- - Currently, only `arm64-v8a` and `armeabi-v7a` are compiled. If you want to compile in other ABIs, etc., you need to edit the `TARGET_ABI_LIST` string on line 19 in the `build.sh`. Also, only the following ABIs are supported by the Android NDK: `arm64-v8a` `armeabi-v7a` `x86_64` `x86`
+ - Currently, only `arm64-v8a` and `armeabi-v7a` are compiled. If you want to compile in other ABIs, etc., you need to edit the `TARGET_ABI_LIST` string on line 21 in the `build.sh`. Alternatively, you can specify the target architectures one by one from the command line using the `--arch` argument. Also, only the following ABIs are supported by the Android NDK: `arm64-v8a` `armeabi-v7a` `x86_64` `x86`
  - The thread to use is calculated based on:
 ```bash
 $(($(nproc) - 2))
